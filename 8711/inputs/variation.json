@@ -1,0 +1,42 @@
+[
+  {
+    "id": "V01",
+    "op": "open",
+    "value": "P03"
+  },
+  {
+    "id": "V02",
+    "op": "expand",
+    "value": null
+  },
+  {
+    "id": "V03",
+    "op": "reply",
+    "value": "跟帖 2"
+  },
+  {
+    "id": "V04",
+    "op": "save",
+    "value": "带一只育苗盘"
+  },
+  {
+    "id": "V05",
+    "op": "open",
+    "value": "P01"
+  },
+  {
+    "id": "V06",
+    "op": "open",
+    "value": "P03"
+  },
+  {
+    "id": "V07",
+    "op": "expand",
+    "value": null
+  },
+  {
+    "id": "V08",
+    "op": "reply",
+    "value": "跟帖 2"
+  }
+]

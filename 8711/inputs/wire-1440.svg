@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1466" viewBox="0 0 1440 1466" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<title>园艺交换社 · 1440 像素布局</title>
+<g id="paper">
+<title>背景</title>
+<rect width="100%" height="100%" fill="#f1f4f8"/>
+</g>
+<g id="grid">
+<title>容器与区域</title>
+<rect x="144" y="0" width="1152" height="81" rx="0" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="172" y="233.56" width="525.23" height="1156.06" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="193" y="355.56" width="483.23" height="168.84" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="193" y="524.41" width="483.23" height="168.84" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="193" y="693.25" width="483.23" height="168.84" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="193" y="862.09" width="483.23" height="168.84" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="193" y="1030.94" width="483.23" height="168.84" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="193" y="1199.78" width="483.23" height="168.84" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="711.23" y="233.56" width="556.77" height="162.39" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+<rect x="797.77" y="258.56" width="47.91" height="30.14" rx="12" fill="#d4e899" stroke="#d5dfe9"/>
+<rect x="711.23" y="411.95" width="556.77" height="423.5" rx="12" fill="#ffffff" stroke="#d5dfe9"/>
+</g>
+<g id="table">
+<title>数据表结构</title>
+</g>
+<g id="controls">
+<title>交互控件</title>
+<rect x="1212" y="20" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="193" y="300.56" width="56" height="40" rx="7" fill="#265941" stroke="#b1c1ce"/>
+<rect x="261" y="300.56" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="329" y="300.56" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="397" y="300.56" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="516.38" y="466.41" width="56" height="40" rx="7" fill="#265941" stroke="#b1c1ce"/>
+<rect x="584.38" y="466.41" width="73.86" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="516.38" y="635.25" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="584.38" y="635.25" width="73.86" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="516.38" y="804.09" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="584.38" y="804.09" width="73.86" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="516.38" y="972.94" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="584.38" y="972.94" width="73.86" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="516.38" y="1141.78" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="584.38" y="1141.78" width="73.86" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="516.38" y="1310.63" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="584.38" y="1310.63" width="73.86" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="1175.44" y="264.06" width="13" height="13" rx="2" fill="#fff" stroke="#b1c1ce"/>
+<rect x="732.23" y="555.45" width="112" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="732.23" y="610.45" width="84" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<rect x="732.23" y="665.45" width="514.77" height="87.75" rx="7" fill="#fff" stroke="#b1c1ce"/>
+<text x="741.23" y="690.45" font-size="13" font-weight="400" fill="#485b71" textLength="91" lengthAdjust="spacingAndGlyphs">写点交换细节…</text>
+<rect x="732.23" y="774.45" width="84" height="40" rx="7" fill="#265941" stroke="#b1c1ce"/>
+<rect x="828.23" y="774.45" width="56" height="40" rx="7" fill="#fff" stroke="#b1c1ce"/>
+</g>
+<g id="illustration">
+<title>图形与坐标</title>
+<g id="icon0">
+<title>图标</title>
+<g transform="translate(172 22.5)">
+<svg viewBox="0 0 36 36" aria-hidden="true" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="35" height="35" x="0" y="0">
+<rect width="36" height="36" rx="11" fill="rgb(38, 89, 65)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<path d="M7 23 L14 14 L20 20 L28 10" stroke="rgb(212, 232, 153)" stroke-width="3px" fill="none" opacity="1" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</path>
+<circle cx="27" cy="10" r="3" fill="rgb(255, 255, 255)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</circle>
+</svg>
+</g>
+</g>
+<g id="icon801">
+<title>图标</title>
+<g transform="translate(211 374.36)">
+<svg viewBox="0 0 60 60" aria-hidden="true" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="48" height="48" x="0" y="0">
+<rect width="60" height="60" rx="18" fill="rgb(214, 237, 215)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<path d="M30 50Q32 37 27 23M30 42Q11 43 11 28Q25 28 30 42M31 36Q34 21 51 20Q50 35 31 36" fill="rgb(56, 118, 83)" stroke="rgb(38, 89, 65)" stroke-width="2px" opacity="1" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</path>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(135, 184, 107)" transform="rotate(0 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(135, 184, 107)" transform="rotate(60 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(135, 184, 107)" transform="rotate(120 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(135, 184, 107)" transform="rotate(180 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(135, 184, 107)" transform="rotate(240 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(135, 184, 107)" transform="rotate(300 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<circle cx="26" cy="20" r="5" fill="rgb(255, 197, 83)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</circle>
+</svg>
+</g>
+</g>
+<g id="icon2926">
+<title>图标</title>
+<g transform="translate(211 543.2)">
+<svg viewBox="0 0 60 60" aria-hidden="true" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="48" height="48" x="0" y="0">
+<rect width="60" height="60" rx="18" fill="rgb(255, 236, 211)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<path d="M30 50Q32 37 27 23M30 42Q11 43 11 28Q25 28 30 42M31 36Q34 21 51 20Q50 35 31 36" fill="rgb(56, 118, 83)" stroke="rgb(38, 89, 65)" stroke-width="2px" opacity="1" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</path>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(0 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(40 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(80 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(120 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(160 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(200 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(240 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(280 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(237, 131, 47)" transform="rotate(320 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<circle cx="26" cy="20" r="5" fill="rgb(255, 197, 83)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</circle>
+</svg>
+</g>
+</g>
+<g id="icon5671">
+<title>图标</title>
+<g transform="translate(211 712.05)">
+<svg viewBox="0 0 60 60" aria-hidden="true" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="48" height="48" x="0" y="0">
+<rect width="60" height="60" rx="18" fill="rgb(251, 225, 220)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<path d="M30 50Q32 37 27 23M30 42Q11 43 11 28Q25 28 30 42M31 36Q34 21 51 20Q50 35 31 36" fill="rgb(56, 118, 83)" stroke="rgb(38, 89, 65)" stroke-width="2px" opacity="1" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</path>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(215, 80, 56)" transform="rotate(0 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(215, 80, 56)" transform="rotate(72 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(215, 80, 56)" transform="rotate(144 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(215, 80, 56)" transform="rotate(216 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(215, 80, 56)" transform="rotate(288 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<circle cx="26" cy="20" r="5" fill="rgb(255, 197, 83)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</circle>
+</svg>
+</g>
+</g>
+<g id="icon7577">
+<title>图标</title>
+<g transform="translate(211 880.89)">
+<svg viewBox="0 0 60 60" aria-hidden="true" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="48" height="48" x="0" y="0">
+<rect width="60" height="60" rx="18" fill="rgb(242, 222, 239)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<path d="M30 50Q32 37 27 23M30 42Q11 43 11 28Q25 28 30 42M31 36Q34 21 51 20Q50 35 31 36" fill="rgb(56, 118, 83)" stroke="rgb(38, 89, 65)" stroke-width="2px" opacity="1" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</path>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(199, 111, 166)" transform="rotate(0 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(199, 111, 166)" transform="rotate(51.42857142857143 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(199, 111, 166)" transform="rotate(102.85714285714286 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(199, 111, 166)" transform="rotate(154.28571428571428 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(199, 111, 166)" transform="rotate(205.71428571428572 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(199, 111, 166)" transform="rotate(257.14285714285717 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(199, 111, 166)" transform="rotate(308.57142857142856 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<circle cx="26" cy="20" r="5" fill="rgb(255, 197, 83)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</circle>
+</svg>
+</g>
+</g>
+<g id="icon10003">
+<title>图标</title>
+<g transform="translate(211 1049.73)">
+<svg viewBox="0 0 60 60" aria-hidden="true" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="48" height="48" x="0" y="0">
+<rect width="60" height="60" rx="18" fill="rgb(225, 233, 251)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<path d="M30 50Q32 37 27 23M30 42Q11 43 11 28Q25 28 30 42M31 36Q34 21 51 20Q50 35 31 36" fill="rgb(56, 118, 83)" stroke="rgb(38, 89, 65)" stroke-width="2px" opacity="1" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</path>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(119, 120, 201)" transform="rotate(0 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(119, 120, 201)" transform="rotate(72 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(119, 120, 201)" transform="rotate(144 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(119, 120, 201)" transform="rotate(216 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(119, 120, 201)" transform="rotate(288 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<circle cx="26" cy="20" r="5" fill="rgb(255, 197, 83)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</circle>
+</svg>
+</g>
+</g>
+<g id="icon11921">
+<title>图标</title>
+<g transform="translate(211 1218.58)">
+<svg viewBox="0 0 60 60" aria-hidden="true" stroke="none" fill="rgb(0, 0, 0)" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none" width="48" height="48" x="0" y="0">
+<rect width="60" height="60" rx="18" fill="rgb(237, 232, 203)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</rect>
+<path d="M30 50Q32 37 27 23M30 42Q11 43 11 28Q25 28 30 42M31 36Q34 21 51 20Q50 35 31 36" fill="rgb(56, 118, 83)" stroke="rgb(38, 89, 65)" stroke-width="2px" opacity="1" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</path>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(136, 102, 138)" transform="rotate(0 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(136, 102, 138)" transform="rotate(90 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(136, 102, 138)" transform="rotate(180 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<ellipse cx="26" cy="13" rx="5" ry="8" fill="rgb(136, 102, 138)" transform="rotate(270 26 20)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</ellipse>
+<circle cx="26" cy="20" r="5" fill="rgb(255, 197, 83)" stroke="none" opacity="1" stroke-width="1px" stroke-opacity="1" fill-opacity="1" stroke-dasharray="none">
+</circle>
+</svg>
+</g>
+</g>
+</g>
+<g id="labels">
+<title>文本与标注</title>
+<text x="219" y="44.5" font-size="12" font-weight="650" fill="#265941" textLength="78.7" lengthAdjust="spacingAndGlyphs">SEED CLUB</text>
+<text x="1134.91" y="44.52" font-size="13" font-weight="400" fill="#35465a" textLength="65.09" lengthAdjust="spacingAndGlyphs">复盘检查 ↗</text>
+<text x="1226" y="45.36" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">复位</text>
+<text x="172" y="149.6" font-size="43" font-weight="650" fill="#265941" textLength="208.56" lengthAdjust="spacingAndGlyphs">园艺交换社</text>
+<text x="172" y="184.31" font-size="15" font-weight="400" fill="#35465a" textLength="360" lengthAdjust="spacingAndGlyphs">并排比较街坊的交换帖，再回到讨论里写下你的回复。</text>
+<text x="193" y="278.16" font-size="20" font-weight="650" fill="#265941" textLength="80" lengthAdjust="spacingAndGlyphs">交换广场</text>
+<text x="624.61" y="274.57" font-size="12" font-weight="650" fill="#265941" textLength="51.63" lengthAdjust="spacingAndGlyphs">6 个主题</text>
+<text x="207" y="325.92" font-size="14" font-weight="650" fill="white" textLength="28" lengthAdjust="spacingAndGlyphs">全部</text>
+<text x="275" y="325.92" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">香草</text>
+<text x="343" y="325.92" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">花种</text>
+<text x="411" y="325.92" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">果蔬</text>
+<text x="271" y="390.36" font-size="12" font-weight="650" fill="#265941" textLength="63.66" lengthAdjust="spacingAndGlyphs">P01　香草</text>
+<text x="271" y="416.41" font-size="17" font-weight="650" fill="#265941" textLength="136" lengthAdjust="spacingAndGlyphs">薄荷分株换香蜂草</text>
+<text x="606.83" y="403.73" font-size="15" font-weight="650" fill="#265941" textLength="51.41" lengthAdjust="spacingAndGlyphs">12 回复</text>
+<text x="211" y="450.16" font-size="15" font-weight="400" fill="#35465a" textLength="360" lengthAdjust="spacingAndGlyphs">水培已生根，可分四小杯，想换一株能泡茶的香蜂草。</text>
+<text x="211" y="490.93" font-size="13" font-weight="400" fill="#35465a" textLength="87.95" lengthAdjust="spacingAndGlyphs">东门 · 周六上午</text>
+<text x="530.38" y="491.76" font-size="14" font-weight="650" fill="white" textLength="28" lengthAdjust="spacingAndGlyphs">讨论</text>
+<text x="598.38" y="491.76" font-size="14" font-weight="650" fill="#265941" textLength="45.86" lengthAdjust="spacingAndGlyphs">＋ 对照</text>
+<text x="271" y="559.21" font-size="12" font-weight="650" fill="#265941" textLength="63.66" lengthAdjust="spacingAndGlyphs">P02　花种</text>
+<text x="271" y="585.26" font-size="17" font-weight="650" fill="#265941" textLength="119" lengthAdjust="spacingAndGlyphs">橙色金盏菊种子</text>
+<text x="615.45" y="572.58" font-size="15" font-weight="650" fill="#265941" textLength="42.78" lengthAdjust="spacingAndGlyphs">8 回复</text>
+<text x="211" y="619" font-size="15" font-weight="400" fill="#35465a" textLength="300" lengthAdjust="spacingAndGlyphs">手收种子分成六包，想试试矮生的蓝色花种。</text>
+<text x="211" y="659.77" font-size="13" font-weight="400" fill="#35465a" textLength="87.95" lengthAdjust="spacingAndGlyphs">东门 · 周日下午</text>
+<text x="530.38" y="660.61" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">讨论</text>
+<text x="598.38" y="660.61" font-size="14" font-weight="650" fill="#265941" textLength="45.86" lengthAdjust="spacingAndGlyphs">＋ 对照</text>
+<text x="271" y="728.05" font-size="12" font-weight="650" fill="#265941" textLength="63.66" lengthAdjust="spacingAndGlyphs">P03　果蔬</text>
+<text x="271" y="754.1" font-size="17" font-weight="650" fill="#265941" textLength="136" lengthAdjust="spacingAndGlyphs">樱桃番茄苗找新家</text>
+<text x="606.83" y="741.42" font-size="15" font-weight="650" fill="#265941" textLength="51.41" lengthAdjust="spacingAndGlyphs">12 回复</text>
+<text x="211" y="787.84" font-size="15" font-weight="400" fill="#35465a" textLength="300" lengthAdjust="spacingAndGlyphs">两盆已长出真叶的红果苗，交换带孔育苗盘。</text>
+<text x="211" y="828.62" font-size="13" font-weight="400" fill="#35465a" textLength="87.95" lengthAdjust="spacingAndGlyphs">西廊 · 周六上午</text>
+<text x="530.38" y="829.45" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">讨论</text>
+<text x="598.38" y="829.45" font-size="14" font-weight="650" fill="#265941" textLength="45.86" lengthAdjust="spacingAndGlyphs">＋ 对照</text>
+<text x="271" y="896.89" font-size="12" font-weight="650" fill="#265941" textLength="63.66" lengthAdjust="spacingAndGlyphs">P04　花种</text>
+<text x="271" y="922.94" font-size="17" font-weight="650" fill="#265941" textLength="119" lengthAdjust="spacingAndGlyphs">一袋重瓣波斯菊</text>
+<text x="615.45" y="910.27" font-size="15" font-weight="650" fill="#265941" textLength="42.78" lengthAdjust="spacingAndGlyphs">5 回复</text>
+<text x="211" y="956.69" font-size="15" font-weight="400" fill="#35465a" textLength="240" lengthAdjust="spacingAndGlyphs">种子已晾干，可交换一小把百日草。</text>
+<text x="211" y="997.46" font-size="13" font-weight="400" fill="#35465a" textLength="87.95" lengthAdjust="spacingAndGlyphs">东门 · 周日下午</text>
+<text x="530.38" y="998.29" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">讨论</text>
+<text x="598.38" y="998.29" font-size="14" font-weight="650" fill="#265941" textLength="45.86" lengthAdjust="spacingAndGlyphs">＋ 对照</text>
+<text x="271" y="1065.74" font-size="12" font-weight="650" fill="#265941" textLength="63.66" lengthAdjust="spacingAndGlyphs">P05　香草</text>
+<text x="271" y="1091.79" font-size="17" font-weight="650" fill="#265941" textLength="102" lengthAdjust="spacingAndGlyphs">迷迭香扦插枝</text>
+<text x="615.45" y="1079.11" font-size="15" font-weight="650" fill="#265941" textLength="42.78" lengthAdjust="spacingAndGlyphs">6 回复</text>
+<text x="211" y="1125.53" font-size="15" font-weight="400" fill="#35465a" textLength="255" lengthAdjust="spacingAndGlyphs">修剪下来的半木质枝条，换一块椰砖。</text>
+<text x="211" y="1166.3" font-size="13" font-weight="400" fill="#35465a" textLength="87.95" lengthAdjust="spacingAndGlyphs">北亭 · 周日上午</text>
+<text x="530.38" y="1167.14" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">讨论</text>
+<text x="598.38" y="1167.14" font-size="14" font-weight="650" fill="#265941" textLength="45.86" lengthAdjust="spacingAndGlyphs">＋ 对照</text>
+<text x="271" y="1234.58" font-size="12" font-weight="650" fill="#265941" textLength="63.66" lengthAdjust="spacingAndGlyphs">P06　果蔬</text>
+<text x="271" y="1260.63" font-size="17" font-weight="650" fill="#265941" textLength="119" lengthAdjust="spacingAndGlyphs">紫苏和小葱拼盘</text>
+<text x="615.45" y="1247.95" font-size="15" font-weight="650" fill="#265941" textLength="42.78" lengthAdjust="spacingAndGlyphs">3 回复</text>
+<text x="211" y="1294.38" font-size="15" font-weight="400" fill="#35465a" textLength="270" lengthAdjust="spacingAndGlyphs">分出一盆紫苏和一丛小葱，交换培育土。</text>
+<text x="211" y="1335.15" font-size="13" font-weight="400" fill="#35465a" textLength="87.95" lengthAdjust="spacingAndGlyphs">西廊 · 周日上午</text>
+<text x="530.38" y="1335.98" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">讨论</text>
+<text x="598.38" y="1335.98" font-size="14" font-weight="650" fill="#265941" textLength="45.86" lengthAdjust="spacingAndGlyphs">＋ 对照</text>
+<text x="732.23" y="278.16" font-size="20" font-weight="650" fill="#265941" textLength="65.53" lengthAdjust="spacingAndGlyphs">对照栏 </text>
+<text x="807.77" y="278.16" font-size="13" font-weight="650" fill="#265941" textLength="27.91" lengthAdjust="spacingAndGlyphs">0 / 3</text>
+<text x="1191.44" y="276.66" font-size="13" font-weight="400" fill="#35465a" textLength="55.56" lengthAdjust="spacingAndGlyphs"> 只看差异</text>
+<text x="824.61" y="344.7" font-size="15" font-weight="400" fill="#35465a" textLength="330" lengthAdjust="spacingAndGlyphs">从左侧或上方选帖，比较分区、回复和交接安排。</text>
+<text x="732.23" y="449.75" font-size="12" font-weight="650" fill="#265941" textLength="109.3" lengthAdjust="spacingAndGlyphs">讨论节选　/　P01</text>
+<text x="732.23" y="494.8" font-size="20" font-weight="650" fill="#265941" textLength="160" lengthAdjust="spacingAndGlyphs">薄荷分株换香蜂草</text>
+<text x="732.23" y="534.2" font-size="15" font-weight="400" fill="#35465a" textLength="180" lengthAdjust="spacingAndGlyphs">叶子　带土还是裸根交接？</text>
+<text x="746.23" y="580.81" font-size="14" font-weight="650" fill="#265941" textLength="84" lengthAdjust="spacingAndGlyphs">展开嵌套讨论</text>
+<text x="746.23" y="635.81" font-size="14" font-weight="650" fill="#265941" textLength="56" lengthAdjust="spacingAndGlyphs">回复主帖</text>
+<text x="1181.56" y="634.96" font-size="12" font-weight="650" fill="#265941" textLength="65.44" lengthAdjust="spacingAndGlyphs">草稿 · 主帖</text>
+<text x="746.23" y="799.81" font-size="14" font-weight="650" fill="white" textLength="56" lengthAdjust="spacingAndGlyphs">保存草稿</text>
+<text x="842.23" y="799.81" font-size="14" font-weight="650" fill="#265941" textLength="28" lengthAdjust="spacingAndGlyphs">清除</text>
+<text x="172" y="1428.23" font-size="13" font-weight="400" fill="#35465a" textLength="277.83" lengthAdjust="spacingAndGlyphs">社区论坛 · 中等　/　合成样本　·　仅在本机运行</text>
+</g>
+</svg>

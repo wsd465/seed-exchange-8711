@@ -1,0 +1,447 @@
+{
+  "baseline": {
+    "records": [
+      {
+        "id": "B01",
+        "op": "zone",
+        "value": "香草",
+        "changed": [
+          "zone"
+        ],
+        "checks": [
+          {
+            "field": "zone",
+            "target": "香草",
+            "value": "香草",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "香草",
+          "only": false,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "B02",
+        "op": "add",
+        "value": "P01",
+        "changed": [
+          "ids"
+        ],
+        "checks": [
+          {
+            "field": "ids",
+            "target": "P01",
+            "value": "P01",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "P01",
+          "zone": "香草",
+          "only": false,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "B03",
+        "op": "zone",
+        "value": "花种",
+        "changed": [
+          "zone"
+        ],
+        "checks": [
+          {
+            "field": "zone",
+            "target": "花种",
+            "value": "花种",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "P01",
+          "zone": "花种",
+          "only": false,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "B04",
+        "op": "add",
+        "value": "P02",
+        "changed": [
+          "ids"
+        ],
+        "checks": [
+          {
+            "field": "ids",
+            "target": "P01,P02",
+            "value": "P01,P02",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "P01,P02",
+          "zone": "花种",
+          "only": false,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "B05",
+        "op": "diff",
+        "value": true,
+        "changed": [
+          "only"
+        ],
+        "checks": [
+          {
+            "field": "only",
+            "target": true,
+            "value": true,
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "P01,P02",
+          "zone": "花种",
+          "only": true,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "B06",
+        "op": "add",
+        "value": "P03",
+        "changed": [
+          "ids"
+        ],
+        "checks": [
+          {
+            "field": "ids",
+            "target": "P01,P02,P03",
+            "value": "P01,P02,P03",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "P01,P02,P03",
+          "zone": "花种",
+          "only": true,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "B07",
+        "op": "add",
+        "value": "P04",
+        "changed": [
+          "full"
+        ],
+        "checks": [
+          {
+            "field": "ids",
+            "target": "P01,P02,P03",
+            "value": "P01,P02,P03",
+            "delta": 0
+          },
+          {
+            "field": "full",
+            "target": true,
+            "value": true,
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "P01,P02,P03",
+          "zone": "花种",
+          "only": true,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": true
+        }
+      },
+      {
+        "id": "B08",
+        "op": "remove",
+        "value": "P02",
+        "changed": [
+          "ids",
+          "full"
+        ],
+        "checks": [
+          {
+            "field": "ids",
+            "target": "P01,P03",
+            "value": "P01,P03",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "P01,P03",
+          "zone": "花种",
+          "only": true,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      }
+    ],
+    "first": null,
+    "stable": true
+  },
+  "variation": {
+    "records": [
+      {
+        "id": "V01",
+        "op": "open",
+        "value": "P03",
+        "changed": [
+          "opened"
+        ],
+        "checks": [
+          {
+            "field": "opened",
+            "target": "P03",
+            "value": "P03",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "全部",
+          "only": false,
+          "opened": "P03",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "V02",
+        "op": "expand",
+        "value": null,
+        "changed": [
+          "expanded"
+        ],
+        "checks": [
+          {
+            "field": "expanded",
+            "target": true,
+            "value": true,
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "全部",
+          "only": false,
+          "opened": "P03",
+          "expanded": true,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "V03",
+        "op": "reply",
+        "value": "跟帖 2",
+        "changed": [
+          "reply"
+        ],
+        "checks": [
+          {
+            "field": "reply",
+            "target": "跟帖 2",
+            "value": "跟帖 2",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "全部",
+          "only": false,
+          "opened": "P03",
+          "expanded": true,
+          "reply": "跟帖 2",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "V04",
+        "op": "save",
+        "value": "带一只育苗盘",
+        "changed": [
+          "draft"
+        ],
+        "checks": [
+          {
+            "field": "draft",
+            "target": "带一只育苗盘",
+            "value": "带一只育苗盘",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "全部",
+          "only": false,
+          "opened": "P03",
+          "expanded": true,
+          "reply": "跟帖 2",
+          "draft": "带一只育苗盘",
+          "full": false
+        }
+      },
+      {
+        "id": "V05",
+        "op": "open",
+        "value": "P01",
+        "changed": [
+          "opened",
+          "expanded",
+          "reply",
+          "draft"
+        ],
+        "checks": [
+          {
+            "field": "opened",
+            "target": "P01",
+            "value": "P01",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "全部",
+          "only": false,
+          "opened": "P01",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "V06",
+        "op": "open",
+        "value": "P03",
+        "changed": [
+          "opened"
+        ],
+        "checks": [
+          {
+            "field": "opened",
+            "target": "P03",
+            "value": "P03",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "全部",
+          "only": false,
+          "opened": "P03",
+          "expanded": false,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "V07",
+        "op": "expand",
+        "value": null,
+        "changed": [
+          "expanded"
+        ],
+        "checks": [
+          {
+            "field": "expanded",
+            "target": true,
+            "value": true,
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "全部",
+          "only": false,
+          "opened": "P03",
+          "expanded": true,
+          "reply": "主帖",
+          "draft": "",
+          "full": false
+        }
+      },
+      {
+        "id": "V08",
+        "op": "reply",
+        "value": "跟帖 2",
+        "changed": [
+          "reply",
+          "draft"
+        ],
+        "checks": [
+          {
+            "field": "draft",
+            "target": "带一只育苗盘",
+            "value": "带一只育苗盘",
+            "delta": 0
+          }
+        ],
+        "actual": {
+          "ids": "",
+          "zone": "全部",
+          "only": false,
+          "opened": "P03",
+          "expanded": true,
+          "reply": "跟帖 2",
+          "draft": "带一只育苗盘",
+          "full": false
+        }
+      }
+    ],
+    "first": null,
+    "stable": true
+  },
+  "fault": {
+    "id": "B02",
+    "field": "ids",
+    "value": "P01",
+    "target": "错误对照"
+  }
+}

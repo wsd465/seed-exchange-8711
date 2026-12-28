@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>园艺交换社 · SEED CLUB</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../reference/style.css">
+<body class="forum"><header><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#265941"/><path d="M7 23 L14 14 L20 20 L28 10" stroke="#d4e899" stroke-width="3" fill="none"/><circle cx="27" cy="10" r="3" fill="white"/></svg>SEED CLUB</div><nav><a href="../reference/">返回成品</a></nav></header>
+ <main><div class="intro"><h1>园艺交换社 · 操作复盘</h1></div>
+ <section class="panel"><div class="row"><select aria-label="场景" id="type"><option value="baseline">基准操作</option><option value="variation">变更操作</option></select><button id="run" class="primary">重放两次</button><label><input id="fault" type="checkbox"> 注入 B02 错误判据</label><label>导入操作记录<input type="file" accept=".json" id="file"></label></div>
+ <b id="result" role="status">加载中…</b><p>选择事件可将下方成品还原到该步。基准操作下开启错误判据，核对首次偏差。导入同结构 JSON 可改变操作值。</p>
+ <div class="tiles"><div class="history" id="events"></div><pre id="detail"></pre></div></section>
+ <iframe title="实时参考页" id="preview" style="width:100%;height:850px;border:0"></iframe></main><script>const folder='inputs'</script><script src="replay.js"></script></body></html>

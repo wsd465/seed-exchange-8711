@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="490" viewBox="0 0 1024 490" font-family="Microsoft YaHei, sans-serif">
+<title>园艺交换社 · 交换帖比较与回复</title>
+<rect width="1024" height="490" fill="#f3f4ed"/>
+<text x="34" y="47" font-size="24" font-weight="bold" fill="#265941">园艺交换社　/　操作路径</text>
+<g id="links" stroke="#265941" stroke-width="2" fill="none">
+<path d="M320 143H357l-7 -6m7 6l-7 6M657 143H694l-7 -6m7 6l-7 6M842 204V250l-6 -7m6 7l6 -7M696 318H660l7 -6m-7 6l7 6M360 318H324l7 -6m-7 6l7 6"/>
+</g>
+<g id="step-01" transform="translate(32 82)">
+<rect width="288" height="122" rx="14" stroke="#9fb9ac" fill="#fff"/>
+<text x="18" y="29" font-size="14" fill="#467452">01</text>
+<text x="18" y="63" font-size="20" font-weight="bold" fill="#265941">切换分区</text>
+<text x="18" y="96" font-size="15" fill="#273b33">香草选 P01，花种选 P02</text>
+</g>
+<g id="step-02" transform="translate(368 82)">
+<rect width="288" height="122" rx="14" stroke="#9fb9ac" fill="#fff"/>
+<text x="18" y="29" font-size="14" fill="#467452">02</text>
+<text x="18" y="63" font-size="20" font-weight="bold" fill="#265941">只看差异</text>
+<text x="18" y="96" font-size="15" fill="#273b33">隐藏相同交接点，保留编号</text>
+</g>
+<g id="step-03" transform="translate(704 82)">
+<rect width="288" height="122" rx="14" stroke="#9fb9ac" fill="#fff"/>
+<text x="18" y="29" font-size="14" fill="#467452">03</text>
+<text x="18" y="63" font-size="20" font-weight="bold" fill="#265941">检查上限</text>
+<text x="18" y="96" font-size="15" fill="#273b33">加入 P03，再试 P04</text>
+</g>
+<g id="step-04" transform="translate(704 257)">
+<rect width="288" height="122" rx="14" stroke="#9fb9ac" fill="#fff"/>
+<text x="18" y="29" font-size="14" fill="#467452">04</text>
+<text x="18" y="63" font-size="20" font-weight="bold" fill="#265941">移除中项</text>
+<text x="18" y="96" font-size="15" fill="#273b33">P01 与 P03 顺序不变</text>
+</g>
+<g id="step-05" transform="translate(368 257)">
+<rect width="288" height="122" rx="14" stroke="#9fb9ac" fill="#fff"/>
+<text x="18" y="29" font-size="14" fill="#467452">05</text>
+<text x="18" y="63" font-size="20" font-weight="bold" fill="#265941">打开讨论</text>
+<text x="18" y="96" font-size="15" fill="#273b33">P03 → 展开跟帖 → 回复叶子</text>
+</g>
+<g id="step-06" transform="translate(32 257)">
+<rect width="288" height="122" rx="14" stroke="#9fb9ac" fill="#fff"/>
+<text x="18" y="29" font-size="14" fill="#467452">06</text>
+<text x="18" y="63" font-size="20" font-weight="bold" fill="#265941">保存本机草稿</text>
+<text x="18" y="96" font-size="15" fill="#273b33">刷新后回到同一条跟帖</text>
+</g>
+<g id="limit">
+<rect x="32" y="411" width="960" height="55" rx="12" fill="#d4e899"/>
+<text x="54" y="446" fill="#265941" font-size="16">容量分支　　第四项加入时提示已满，保留前三项。若要加入新主题，先移除一项再重试。</text>
+</g>
+</svg>

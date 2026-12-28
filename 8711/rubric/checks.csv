@@ -1,0 +1,23 @@
+﻿检查编号,需求编号,类别,输入,操作,达标判据,容差,参考实现实测,证据或复验脚本（相对题包根目录）,失败条件（任一即否）,通过（是/否）
+UI1440,R1、R5,视觉,inputs/wire-1440.svg,Chrome 视口 1440×900。核对初始与操作态,核对分区与主题流｜三格对照｜讨论节选与草稿。文字可读，图层不遮挡，页面不横向溢出,页面宽度超出 0 px，SVG 文字边界舍入 ≤ 2 px,全页截图 1440×1466、1440×1523，宽度与文字边界断言通过,evidence/start-1440.png | evidence/active-1440.png,任一关键控件被裁切、标签重叠或横向溢出即否,是
+UI390,R1、R5,视觉,inputs/wire-390.svg,Chrome 视口 390×844。核对初始与操作态,核对分区与主题流｜三格对照｜讨论节选与草稿。文字可读，图层不遮挡，页面不横向溢出,页面宽度超出 0 px，SVG 文字边界舍入 ≤ 2 px,全页截图 390×1956、390×2326，宽度与文字边界断言通过,evidence/start-390.png | evidence/active-390.png,任一关键控件被裁切、标签重叠或横向溢出即否,是
+ACT,R2、R3、R4,交互,P01、P02、P03、P04,切到香草选 P01，切到花种选 P02，开启只看差异，再回全部选 P03 和 P04。移除中项，展开 P03 的跟帖，回复叶子后保存并刷新。,前两帖交接点相同，开启差异后隐藏该行。满槽提示，删中项后保持顺序。刷新后恢复对应跟帖草稿,顺序和文本严格一致,"P01,P03；第四项被拦截，P03 跟帖 2 草稿“一盆紫苏”刷新后恢复",tests/verify.cjs | evidence/active-390.png,误收第四项、漏提示、草稿串帖或丢失,是
+CASE,R1、R2、R3,综合定量,inputs/topics.json,切到香草选 P01，切到花种选 P02，开启只看差异，再回全部选 P03 和 P04。移除中项，展开 P03 的跟帖，回复叶子后保存并刷新。,最多三项，第四项加入被拒绝。移除 P02 后依次为 P01、P03。两项相同的回复数和时段消失。,精确匹配,P01、P02 交接点隐藏。加入 P03 后已满，P04 被拒。移除 P02 后编号 P01、P03，截图中只见分区与交接差异。,evidence/events.json | evidence/active-1440.png | tests/verify.cjs,核心操作缺失、与判据不符或重复执行改变结论,是
+B01,R2、R6,功能,inputs/baseline.json,按序执行至 B01，切换分区 香草,zone=香草,精确匹配,zone=香草,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B02,R2、R6,功能,inputs/baseline.json,按序执行至 B02，加入 P01,ids=P01,精确匹配,ids=P01,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B03,R2、R6,功能,inputs/baseline.json,按序执行至 B03，切换分区 花种,zone=花种,精确匹配,zone=花种,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B04,R2、R6,功能,inputs/baseline.json,按序执行至 B04，加入 P02,"ids=P01,P02",精确匹配,"ids=P01,P02",evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B05,R2、R6,功能,inputs/baseline.json,按序执行至 B05，仅显示不同字段 开启,only=开启,精确匹配,only=开启,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B06,R2、R6,功能,inputs/baseline.json,按序执行至 B06，加入 P03,"ids=P01,P02,P03",精确匹配,"ids=P01,P02,P03",evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B07,R2、R6,功能,inputs/baseline.json,按序执行至 B07，加入 P04,"ids=P01,P02,P03，full=开启",精确匹配,"ids=P01,P02,P03，full=开启",evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+B08,R2、R6,功能,inputs/baseline.json,按序执行至 B08，移除主题 P02,"ids=P01,P03",精确匹配,"ids=P01,P03",evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V01,R3、R6,功能,inputs/variation.json,按序执行至 V01，打开主题 P03,opened=P03,精确匹配,opened=P03,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V02,R3、R6,功能,inputs/variation.json,按序执行至 V02，展开嵌套讨论,expanded=开启,精确匹配,expanded=开启,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V03,R3、R6,功能,inputs/variation.json,按序执行至 V03，选择回复对象 跟帖 2,reply=跟帖 2,精确匹配,reply=跟帖 2,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V04,R3、R6,功能,inputs/variation.json,按序执行至 V04，保存 带一只育苗盘,draft=带一只育苗盘,精确匹配,draft=带一只育苗盘,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V05,R3、R6,功能,inputs/variation.json,按序执行至 V05，打开主题 P01,opened=P01,精确匹配,opened=P01,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V06,R3、R6,功能,inputs/variation.json,按序执行至 V06，打开主题 P03,opened=P03,精确匹配,opened=P03,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V07,R3、R6,功能,inputs/variation.json,按序执行至 V07，展开嵌套讨论,expanded=开启,精确匹配,expanded=开启,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+V08,R3、R6,功能,inputs/variation.json,按序执行至 V08，选择回复对象 跟帖 2,draft=带一只育苗盘,精确匹配,draft=带一只育苗盘,evidence/events.json | tests/expected.json,任一判据超差、顺序不一致或第二轮状态不同,是
+NEG,R6,异常,tests/fault.json,先改变基准第二步输入，再恢复输入并开启错误判据,两次都定位 B02，错误判据显示首个字段,步骤和字段精确相同,输入变更定位 B02，错误判据定位 B02 / ids，实得 P01,evidence/events.json | tests/verify.cjs,错误未被捕获或定位错位,是
+RUN,R6,运行,全新浏览器上下文,运行 tests/verify.cjs，按两档视口操作，基准和变更各回放两遍,不依赖外网，无控制台错误，两轮一致,外连与错误数均为 0,external requests=0 console errors=0 PASS，两组 stable=true,evidence/events.json | tests/verify.cjs,启动失败、依赖外网、控制台报错或回放不一致,是

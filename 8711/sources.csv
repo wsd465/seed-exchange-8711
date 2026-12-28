@@ -1,0 +1,28 @@
+path,author,origin,version,license,bytes,sha256
+.gitattributes,wsd465,原创委托、说明或验收记录,1.0,SOURCES.md,8,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da
+8711/brief/request.md,wsd465,原创委托、说明或验收记录,1.0,SOURCES.md,2658,3a4c3ed7fcb9f32b0fee4605ff5c601331dc8a577408658da0ba6864003b51b8
+8711/comparison.md,wsd465,原创委托、说明或验收记录,1.0,SOURCES.md,883,f8e2dc418bc6bae52de18cf735bcd78c9ba80bf3c77d7ae530322023ed8bd657
+8711/evidence/active-1440.png,wsd465,本题 Chrome 实际画面,1.0,SOURCES.md,151762,3e3f3979e6b12253e59b7bf0ca03d02958fcfb44506899f0c5df4b47200eee74
+8711/evidence/active-390.png,wsd465,本题 Chrome 实际画面,1.0,SOURCES.md,140539,a5bd093db301cc8f225ee017b32d3ffa0dbe8622463aba4fc76df608709395ae
+8711/evidence/events.json,wsd465,本题在 Chrome 的实测事件,1.0,SOURCES.md,9291,2a8fc83783e59cb7782d095bd1dfc9d8e8419bf6e03681e02b65504212140ddf
+8711/evidence/start-1440.png,wsd465,本题 Chrome 实际画面,1.0,SOURCES.md,137743,a17e15491857282b9fdb6f3feba09b96e36978c04eee915f9a5ac2b4fb2b9d3e
+8711/evidence/start-390.png,wsd465,本题 Chrome 实际画面,1.0,SOURCES.md,121113,c2d411391be4eada5cca1dec8b90e5e13a4e55b282a03998b53f1f10b21b98b8
+8711/inputs/baseline.json,wsd465,按本题业务约束合成输入,1.0,SOURCES.md,510,f8c157eaf7fe26bd4004e49863881f23d8481489fe3900c225dd64db7fce7cd4
+8711/inputs/dictionary.json,wsd465,按本题业务约束合成输入,1.0,SOURCES.md,368,2d00d69e8c856f022fed8f6cc7777855c170903c2916ad27a9aa4dbd31b06406
+8711/inputs/flow.svg,wsd465,本题页面的矢量布局与坐标导出,1.0,SOURCES.md,2999,b6f25ae44f757cd64889e925ced945654fcc0a5e36418124b4927d6b8a9b0573
+8711/inputs/topics.json,wsd465,按本题业务约束合成输入,1.0,SOURCES.md,2333,60c5dfacc7dc139d49fa8aeb121cedaa1e0cb4e2d7dd364299a020623506f213
+8711/inputs/variation.json,wsd465,按本题业务约束合成输入,1.0,SOURCES.md,536,609f8edb93eef0c12b60683ba1442dc15a05f72777bf29ee7089c82d9bd7d52e
+8711/inputs/wire-1440.svg,wsd465,本题页面的矢量布局与坐标导出,1.0,SOURCES.md,27699,54df11542c990465cca616f6e2258e16d0562d74ccc134d303d59d4f5bf6322a
+8711/inputs/wire-390.svg,wsd465,本题页面的矢量布局与坐标导出,1.0,SOURCES.md,27697,8c20ef59c60a17f38fa420ff22442ed7d6d018fc8270df95667fad3b6ded5eac
+8711/README.md,wsd465,原创委托、说明或验收记录,1.0,SOURCES.md,3208,c54fd202b3cf59b5ac7592661c32ebc6eb259af41668beff3b261150db29bbd4
+8711/reference/app.js,wsd465,自制浏览器实现与项目内通用控件,1.0,SOURCES.md,7740,06430d13ce9315c77907cc894bbd76b4cdf5b2390a4b4b20f1a7e5fd40a441e8
+8711/reference/index.html,wsd465,自制浏览器实现与项目内通用控件,1.0,SOURCES.md,1099,7ea1041461c6a49643988e7a19d7688c718fce3eb78b1a05eb5647279d0ca2d2
+8711/reference/style.css,wsd465,自制浏览器实现与项目内通用控件,1.0,SOURCES.md,6534,4042de5b3c510bedbc199656f55b61fdc8d5b04e768a83628a35659ee5d508e2
+8711/rubric/checks.csv,wsd465,原创委托、说明或验收记录,1.0,SOURCES.md,6732,ec97fd0675ad956d02f1761ead2741922105f3473bd9252926e2487d2f5f5539
+8711/SOURCES.md,wsd465,原创委托、说明或验收记录,1.0,SOURCES.md,1309,8705f4857bc4079c341b747a2dcaec6183375e763b3bee43de1ed94e29b7ad64
+8711/tests/expected.json,wsd465,自制回放与独立判据,1.0,SOURCES.md,639,35418a33244c681109b699bc5f7681f6f73c0138293d3277e471351491f093ff
+8711/tests/fault.json,wsd465,自制回放与独立判据,1.0,SOURCES.md,648,0f057a1d457699e90dea5cfe03877619924848e273078defd8496d2ff8c1ec00
+8711/tests/index.html,wsd465,自制回放与独立判据,1.0,SOURCES.md,1560,032ed9d09422c3e3f9e8bd689819429bcd85c47ead6cb730bd6125d1cd18904b
+8711/tests/replay.js,wsd465,自制回放与独立判据,1.0,SOURCES.md,3134,9caf80ef6ba596ad2aaa48d80be8bd7a32dd974238a8ac173105eb621247e7d8
+8711/tests/verify.cjs,wsd465,自制回放与独立判据,1.0,SOURCES.md,5440,e756db7af8b0cc8fdadc0d63171121f1356ba508ff0528e26088ccc9828a713d
+README.md,wsd465,原创委托、说明或验收记录,1.0,SOURCES.md,107,f4734bd19232bb00b7c878864b5ba7c476c6a98e28ab282fe96a321bc8c52410

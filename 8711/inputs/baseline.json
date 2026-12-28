@@ -1,0 +1,42 @@
+[
+  {
+    "id": "B01",
+    "op": "zone",
+    "value": "香草"
+  },
+  {
+    "id": "B02",
+    "op": "add",
+    "value": "P01"
+  },
+  {
+    "id": "B03",
+    "op": "zone",
+    "value": "花种"
+  },
+  {
+    "id": "B04",
+    "op": "add",
+    "value": "P02"
+  },
+  {
+    "id": "B05",
+    "op": "diff",
+    "value": true
+  },
+  {
+    "id": "B06",
+    "op": "add",
+    "value": "P03"
+  },
+  {
+    "id": "B07",
+    "op": "add",
+    "value": "P04"
+  },
+  {
+    "id": "B08",
+    "op": "remove",
+    "value": "P02"
+  }
+]
